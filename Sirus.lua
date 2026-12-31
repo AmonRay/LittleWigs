@@ -17,6 +17,13 @@ function R:PartyZone(m, instance)
 	if id then return id == instance end
 end
 
+function R:ChallengeState()
+	if C_ChallengeMode and C_ChallengeMode.IsChallengeModeActive then
+		if not C_ChallengeMode.IsChallengeModeActive() then return 0 end
+		return C_ChallengeMode.GetActiveChallengeMapID and C_ChallengeMode.GetActiveChallengeMapID() or -1
+	end
+end
+
 function R:ChallengeID(mod, id)
 	if C_ChallengeMode and C_ChallengeMode.GetActiveChallengeMapID then
 		local current = C_ChallengeMode.GetActiveChallengeMapID()
