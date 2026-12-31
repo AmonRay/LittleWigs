@@ -8,6 +8,7 @@
 ## X-License: All Rights Reserved. You are free to fork and modify on GitHub, please ask us about anything else.
 ## Dependencies: !InnK-Libs, BigWigs
 ## Version: sirus-reborn
+## X-DBM-Source: https://github.com/InnK-Addons/DBM_For_Sirus/tree/938c9a55071308bfb46a7be6b6c2820356437536
 ## X-Upstream: f8a003fb
 ## X-BigWigs-Minimum: 434
 
