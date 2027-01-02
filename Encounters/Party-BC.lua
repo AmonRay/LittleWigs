@@ -2748,6 +2748,7 @@ end
 -- CoT_BlackMorass/PortalTimers.lua
 do
 local function loadModule(...)
+local GetWorldStateUIInfo = DBM.WorldStateInfo
 local _, BC = ...
 local mod, L = BC.New("PT", 12)
 mod:SetModelID(17839)

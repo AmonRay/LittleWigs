@@ -928,6 +928,7 @@ end
 -- Party.lua
 do
 local function loadModule(...)
+local GetWorldStateUIInfo = DBM.WorldStateInfo
 local addon, P = ...
 
 function P.New(id, tab, ...)

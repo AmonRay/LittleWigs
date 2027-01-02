@@ -351,6 +351,7 @@ end
 -- Snowman.lua
 do
 local function loadModule(...)
+local GetWorldStateUIInfo = DBM.WorldStateInfo
 local addon = ...
 local mod = DBM:NewMod("Snowman", addon)
 local L   = mod:GetLocalizedStrings()
